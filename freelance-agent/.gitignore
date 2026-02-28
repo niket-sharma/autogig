@@ -1,0 +1,27 @@
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# Data (contains scraped job info)
+data/*.json
+logs/*.txt
+logs/*.log
+
+# Credentials
+config/credentials.json
+config/auth-*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

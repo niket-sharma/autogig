@@ -1,0 +1,19 @@
+# Freelance Agent Dependencies
+
+# Job scraping
+feedparser==6.0.10
+beautifulsoup4==4.12.2
+requests==2.31.0
+
+# Browser automation (for non-API platforms)
+playwright==1.40.0
+selenium==4.16.0
+
+# Data processing
+pandas==2.1.4
+
+# Environment management
+python-dotenv==1.0.0
+
+# API clients (for later phases)
+# python-upwork==3.2.0  # Uncomment when ready for OAuth

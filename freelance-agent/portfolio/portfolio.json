@@ -1,0 +1,82 @@
+{
+  "freelancer": {
+    "name": "Niket Sharma",
+    "title": "AI/ML Engineer & Data Scientist",
+    "bio": "PhD with 10+ years experience in AI/ML, data science, and automation. Chemical engineering background with expertise in process optimization and data-driven solutions.",
+    "linkedin": "https://www.linkedin.com/in/niket-sharma/",
+    "github": "https://github.com/niket-sharma",
+    "hourly_rate": "$75-150/hr",
+    "availability": "Part-time (10-20 hrs/week)",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Data Analysis",
+      "Web Scraping",
+      "API Development",
+      "Automation",
+      "Flask/Django",
+      "React/JavaScript",
+      "SQL/NoSQL",
+      "AWS/Cloud"
+    ]
+  },
+  "projects": [
+    {
+      "id": "p001",
+      "title": "AI Finance Coach",
+      "description": "Built an AI-powered finance coaching system with multi-agent architecture",
+      "tech_stack": ["Python", "OpenAI", "Flask", "React"],
+      "budget": "$2000",
+      "duration": "2 weeks",
+      "client_rating": 5.0,
+      "tags": ["ai", "python", "automation", "full-stack"]
+    },
+    {
+      "id": "p002",
+      "title": "Autonomous Freelancer System",
+      "description": "Developed autonomous job discovery and bidding system using OpenClaw",
+      "tech_stack": ["Python", "Web Scraping", "Automation", "API Integration"],
+      "budget": "$3000",
+      "duration": "3 weeks",
+      "client_rating": 5.0,
+      "tags": ["automation", "python", "scraping", "ai"]
+    },
+    {
+      "id": "p003",
+      "title": "Data Analysis Pipeline",
+      "description": "Built ETL pipeline for petrochemical process data analysis",
+      "tech_stack": ["Python", "Pandas", "SQL", "Airflow"],
+      "budget": "$1500",
+      "duration": "1 week",
+      "client_rating": 5.0,
+      "tags": ["data-analysis", "python", "etl", "sql"]
+    }
+  ],
+  "testimonials": [
+    {
+      "client": "AIChE",
+      "text": "Exceptional work on process development optimization. Winner of Process Development Award.",
+      "project_id": "p003",
+      "rating": 5.0
+    }
+  ],
+  "certifications": [
+    {
+      "name": "PhD in Chemical Engineering",
+      "issuer": "University",
+      "year": 2015
+    },
+    {
+      "name": "GRE 320/340",
+      "issuer": "ETS",
+      "year": 2024
+    }
+  ],
+  "stats": {
+    "total_projects": 3,
+    "total_earnings": "$6500",
+    "avg_rating": 5.0,
+    "completion_rate": "100%",
+    "response_time": "<2 hours"
+  }
+}
